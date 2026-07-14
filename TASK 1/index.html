@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aether is a premium digital design and development agency crafting immersive high-performance web experiences.">
+  <title>AETHER — Architects of the Digital Frontier</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Canvas Background for Hero Section -->
+  <canvas id="hero-canvas"></canvas>
+
+  <!-- Interactive Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container container">
+      <!-- Logo -->
+      <a href="#" class="nav-logo" id="nav-logo">
+        <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M16 2L30 10V22L16 30L2 22V10L16 2Z" stroke="url(#logo-grad)" stroke-width="2.5" stroke-linejoin="round" />
+          <path d="M16 8L25 13V19L16 24L7 19V13L16 8Z" fill="url(#logo-grad)" fill-opacity="0.2" stroke="url(#logo-grad)" stroke-width="1.5" />
+          <circle cx="16" cy="16" r="3" fill="url(#logo-grad)" />
+          <defs>
+            <linearGradient id="logo-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#00f2fe" />
+              <stop offset="100%" stop-color="#7f00ff" />
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="logo-text">AETHER</span>
+      </a>
+
+      <!-- Desktop Links -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
+          <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+          <li class="nav-item"><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li class="nav-item mobile-cta"><a href="#contact" class="btn btn-primary magnetic-btn">Get Started</a></li>
+        </ul>
+      </nav>
+
+      <!-- Navigation Actions -->
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary nav-cta-btn magnetic-btn">Get Started</a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+          <span class="bar bar-1"></span>
+          <span class="bar bar-2"></span>
+          <span class="bar bar-3"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrapper -->
+  <main>
+    
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-grid">
+        <!-- Hero Text -->
+        <div class="hero-content reveal-item">
+          <div class="hero-badge-wrapper">
+            <span class="hero-badge">THE NEXT EVOLUTION OF WEB DEVELOPMENT</span>
+          </div>
+          <h1 class="hero-title">
+            Architects of the <span class="text-gradient">Digital Frontier</span>
+          </h1>
+          <p class="hero-subtitle">
+            We craft immersive, high-performance web experiences designed to elevate brands and create lasting impressions. Tactile design meets cutting-edge engineering.
+          </p>
+          <div class="hero-cta-group">
+            <a href="#contact" class="btn btn-primary magnetic-btn btn-glow">
+              <span>Start Project</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#features" class="btn btn-secondary magnetic-btn">
+              <span>Explore Tech</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero 3D Interactive Card -->
+        <div class="hero-visual reveal-item delay-1">
+          <div class="tilt-card-wrapper">
+            <div class="tilt-card hero-3d-card" data-tilt-intensity="15">
+              <div class="card-glow"></div>
+              <div class="card-content-3d">
+                <!-- Floating Card Header -->
+                <div class="card-header-glass layer" data-depth="40">
+                  <div class="status-indicator">
+                    <span class="pulse-dot"></span>
+                    <span>Aether Engine v2.4</span>
+                  </div>
+                  <div class="controls">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                  </div>
+                </div>
+
+                <!-- Main Data Visual -->
+                <div class="card-body-visual layer" data-depth="20">
+                  <div class="dashboard-chart">
+                    <div class="chart-bar-group">
+                      <div class="chart-bar" style="--height: 40%"></div>
+                      <div class="chart-bar" style="--height: 65%"></div>
+                      <div class="chart-bar" style="--height: 50%"></div>
+                      <div class="chart-bar" style="--height: 85%"></div>
+                      <div class="chart-bar active" style="--height: 100%"></div>
+                      <div class="chart-bar" style="--height: 75%"></div>
+                      <div class="chart-bar" style="--height: 90%"></div>
+                    </div>
+                  </div>
+                  <div class="dashboard-stats-row">
+                    <div class="stat-mini">
+                      <span class="stat-label">LATENCY</span>
+                      <span class="stat-value text-glow-teal">12ms</span>
+                    </div>
+                    <div class="stat-mini">
+                      <span class="stat-label">FPS</span>
+                      <span class="stat-value text-glow-purple">120</span>
+                    </div>
+                    <div class="stat-mini">
+                      <span class="stat-label">LOAD</span>
+                      <span class="stat-value">99.8%</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Floating Code Card -->
+                <div class="floating-code-card layer" data-depth="60">
+                  <div class="code-header">
+                    <span>render.js</span>
+                  </div>
+                  <pre class="code-body"><code>const web3d = new Aether({
+  target: '#canvas',
+  interactive: true,
+  parallax: 0.85
+});
+web3d.initialize();</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator Down -->
+      <a href="#features" class="scroll-down-indicator" aria-label="Scroll to features">
+        <span class="scroll-mouse">
+          <span class="scroll-wheel"></span>
+        </span>
+      </a>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section section-padding" id="features">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-item">
+          <span class="section-tagline">CORE CAPABILITIES</span>
+          <h2 class="section-title">Engineered for the Modern Web</h2>
+          <p class="section-subtitle">
+            We focus on interactions that feel tactile, layouts that adapt fluidly, and code architectures that achieve maximum speed.
+          </p>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="features-grid">
+          
+          <!-- Feature Card 1 -->
+          <div class="tilt-card feature-card reveal-item delay-1" data-tilt-intensity="10">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="card-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <h3 class="card-title">Tactile 3D Interfaces</h3>
+              <p class="card-text">
+                Immersive interfaces that react to user inputs in realistic dimensions, blending motion design with hardware-accelerated rendering.
+              </p>
+              <a href="#" class="card-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            </div>
+          </div>
+
+          <!-- Feature Card 2 -->
+          <div class="tilt-card feature-card reveal-item delay-2" data-tilt-intensity="10">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="card-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <h3 class="card-title">Fluid Responsive Engines</h3>
+              <p class="card-text">
+                Layouts built from the ground up to support any aspect ratio or device scale, scaling layouts fluidly with mathematical precision.
+              </p>
+              <a href="#" class="card-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            </div>
+          </div>
+
+          <!-- Feature Card 3 -->
+          <div class="tilt-card feature-card reveal-item delay-3" data-tilt-intensity="10">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="card-icon-box">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+                </svg>
+              </div>
+              <h3 class="card-title">High Performance Core</h3>
+              <p class="card-text">
+                Sub-millisecond processing pipelines and heavily audited bundles ensure instant loading and consistent 60fps animations.
+              </p>
+              <a href="#" class="card-link">Learn More <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg></a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats & About Section -->
+    <section class="about-section section-padding" id="about">
+      <div class="container about-grid">
+        <!-- Interactive Tech Display (Left) -->
+        <div class="about-visual reveal-item">
+          <div class="tilt-card about-tech-display" data-tilt-intensity="8">
+            <div class="card-glow"></div>
+            <div class="tech-lines">
+              <svg width="100%" height="100%" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <!-- Glowing node network visual -->
+                <path d="M50 150H350" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
+                <path d="M200 50V250" stroke="rgba(255,255,255,0.05)" stroke-width="2"/>
+                <circle cx="200" cy="150" r="80" stroke="url(#tech-circle-grad)" stroke-width="1.5" stroke-dasharray="8 6"/>
+                <circle cx="200" cy="150" r="120" stroke="rgba(255,255,255,0.03)" stroke-width="1"/>
+                
+                <g class="glow-node">
+                  <circle cx="200" cy="70" r="6" fill="#00f2fe"/>
+                  <circle cx="200" cy="70" r="14" stroke="#00f2fe" stroke-width="1" opacity="0.5"/>
+                </g>
+                <g class="glow-node">
+                  <circle cx="120" cy="150" r="6" fill="#7f00ff"/>
+                  <circle cx="120" cy="150" r="14" stroke="#7f00ff" stroke-width="1" opacity="0.5"/>
+                </g>
+                <g class="glow-node">
+                  <circle cx="280" cy="150" r="6" fill="#00f2fe"/>
+                  <circle cx="280" cy="150" r="14" stroke="#00f2fe" stroke-width="1" opacity="0.5"/>
+                </g>
+                <g class="glow-node">
+                  <circle cx="200" cy="230" r="6" fill="#7f00ff"/>
+                  <circle cx="200" cy="230" r="14" stroke="#7f00ff" stroke-width="1" opacity="0.5"/>
+                </g>
+                
+                <defs>
+                  <linearGradient id="tech-circle-grad" x1="120" y1="70" x2="280" y2="230" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#00f2fe" />
+                    <stop offset="100%" stop-color="#7f00ff" />
+                  </linearGradient>
+                </defs>
+              </svg>
+              <!-- Center floating text -->
+              <div class="tech-display-center text-center">
+                <span class="tech-percent">99.9%</span>
+                <span class="tech-label">ACCURACY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Text content & Stats counters (Right) -->
+        <div class="about-content reveal-item delay-1">
+          <span class="section-tagline">OUR ETHOS</span>
+          <h2 class="section-title">Beyond Standard Interfaces</h2>
+          <p class="section-subtitle">
+            AETHER stands at the intersection of aesthetics and functionality. We construct digital products that engage the human mind and process workflows smoothly.
+          </p>
+          <p class="about-text-desc">
+            We partner with innovative tech firms, VC funds, and growing startups to turn visionary ideas into production-level web applications.
+          </p>
+          
+          <!-- Stats Cards Grid -->
+          <div class="stats-grid">
+            <div class="stat-card">
+              <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+              <span class="stat-title">Completed Projects</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="99">0</span><span class="stat-suffix">%</span>
+              <span class="stat-title">Client Satisfaction</span>
+            </div>
+            <div class="stat-card">
+              <span class="stat-number" data-target="12" data-decimals="0">0</span><span class="stat-suffix">M+</span>
+              <span class="stat-title">End Users Reached</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section section-padding" id="testimonials">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header text-center reveal-item">
+          <span class="section-tagline">TESTIMONIALS</span>
+          <h2 class="section-title">What Our Partners Say</h2>
+          <p class="section-subtitle">
+            Read comments from tech founders and managers who have deployed our designs globally.
+          </p>
+        </div>
+
+        <!-- Testimonials Cards Grid -->
+        <div class="testimonials-grid">
+          <!-- Testimonial 1 -->
+          <div class="tilt-card testimonial-card reveal-item delay-1" data-tilt-intensity="8">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="testimonial-rating">
+                <!-- 5 stars -->
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <p class="testimonial-text">
+                "AETHER transformed our platform's UX. The custom interactive graphics and 3D card controls immediately captured the attention of our seed investors. They are unparalleled in frontend details."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image: linear-gradient(135deg, #00f2fe, #4facfe);"></div>
+                <div class="author-info">
+                  <span class="author-name">Marcus Vance</span>
+                  <span class="author-title">CTO, Crypton Labs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 2 -->
+          <div class="tilt-card testimonial-card reveal-item delay-2" data-tilt-intensity="8">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="testimonial-rating">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <p class="testimonial-text">
+                "Their execution is absolutely flawless. The page performs beautifully on high-dpi mobile screens and loads instantly. The scrolling feels highly precise and reactive."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image: linear-gradient(135deg, #7f00ff, #e100ff);"></div>
+                <div class="author-info">
+                  <span class="author-name">Elena Rostova</span>
+                  <span class="author-title">VP Design, Horizon Fintech</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Testimonial 3 -->
+          <div class="tilt-card testimonial-card reveal-item delay-3" data-tilt-intensity="8">
+            <div class="card-glow"></div>
+            <div class="card-content">
+              <div class="testimonial-rating">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="#00f2fe"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+              </div>
+              <p class="testimonial-text">
+                "Our conversion rates increased by 40% after rolling out the redesigned workspace they crafted. The visual hierarchy is beautiful, and the details are absolutely premium."
+              </p>
+              <div class="testimonial-author">
+                <div class="author-avatar" style="background-image: linear-gradient(135deg, #ff007f, #7f00ff);"></div>
+                <div class="author-info">
+                  <span class="author-name">Alex Thorne</span>
+                  <span class="author-title">Founder, Hyperion SaaS</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter CTA Section -->
+    <section class="cta-section section-padding" id="contact">
+      <div class="container reveal-item">
+        <div class="cta-box-glass">
+          <div class="cta-glow-dot"></div>
+          <div class="cta-content text-center">
+            <h2 class="section-title">Ready to Sculpt the Future?</h2>
+            <p class="section-subtitle">
+              Join forces with AETHER to construct highly performant, visually striking digital interfaces. Enter your email to begin our collaborative briefing.
+            </p>
+            
+            <form class="cta-form" id="newsletter-form" onsubmit="event.preventDefault();">
+              <div class="input-glow-group">
+                <input type="email" placeholder="Your Email Address" required class="cta-input">
+                <button type="submit" class="btn btn-primary magnetic-btn btn-glow">
+                  <span>Get Started</span>
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+                </button>
+              </div>
+              <div id="form-message" class="form-feedback"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Simple Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <!-- Info Column -->
+      <div class="footer-info">
+        <a href="#" class="nav-logo footer-logo">
+          <svg class="logo-icon" width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M16 2L30 10V22L16 30L2 22V10L16 2Z" stroke="url(#footer-logo-grad)" stroke-width="2.5" stroke-linejoin="round" />
+            <path d="M16 8L25 13V19L16 24L7 19V13L16 8Z" fill="url(#footer-logo-grad)" fill-opacity="0.2" stroke="url(#footer-logo-grad)" stroke-width="1.5" />
+            <defs>
+              <linearGradient id="footer-logo-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#00f2fe" />
+                <stop offset="100%" stop-color="#7f00ff" />
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="logo-text">AETHER</span>
+        </a>
+        <p class="footer-desc">
+          Crafting hardware-accelerated digital designs and applications that redefine high-fidelity web experiences.
+        </p>
+      </div>
+
+      <!-- Links Columns -->
+      <div class="footer-links-col">
+        <h4 class="footer-title">Platform</h4>
+        <ul class="footer-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-title">Legal</h4>
+        <ul class="footer-links">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms of Service</a></li>
+          <li><a href="#">Cookie settings</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h4 class="footer-title">Connect</h4>
+        <ul class="footer-links">
+          <li><a href="#">Twitter/X</a></li>
+          <li><a href="#">GitHub</a></li>
+          <li><a href="#">LinkedIn</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Copyright -->
+    <div class="container footer-bottom">
+      <p>&copy; 2026 AETHER. All rights reserved. Made for elite frontend experiences.</p>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
